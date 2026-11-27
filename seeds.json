@@ -1,11 +1,11 @@
 {
-  "provider_id": "com.meshnetprotocol.profile.v89",
-  "name": "种子V89",
-  "description": "V89版本的种子，包含动态标签测试",
+  "provider_id": "com.meshnetprotocol.profile.v90",
+  "name": "种子V90",
+  "description": "V90版本的种子，包含动态标签测试",
   "tags": [
     "Seeds",
     "SmartRouting",
-    "V89"
+    "V90"
   ],
   "author": "OpenMesh Team",
   "visibility": "public",
@@ -72,9 +72,9 @@
         "type": "shadowsocks",
         "tag": "meshflux69 [美国1]",
         "server": "64.177.43.69",
-        "server_port": 15733,
+        "server_port": 30322,
         "method": "aes-256-gcm",
-        "password": "mQ7K8J92IuLXWeYv"
+        "password": "bGEnoY0DJGkqI0SG"
       },
       {
         "type": "shadowsocks",
